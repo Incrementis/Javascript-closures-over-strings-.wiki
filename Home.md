@@ -57,8 +57,16 @@ The function eval in function _**TypeYourCode**_ will interpret global varibles 
 The solution for this challenge should be avoiding strings as code and using functions if possible.
 
 ## Content
-The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-closures-over-strings-/blob/master/wiki_images/Figure1.png)
 
-STILL IN WORK!!
+* "_Steps in Pixel_" defines in which steps of pixels the height and width of the rectangle/square should be increased
+* "_Number of iterations_" defines how many times the rectangle/square should be increased
+* "_Time in milliseconds_" defines periodically every iteration (Except the first one)
+* 🅱️ utton  "_GO(Ugly)_" starts the benchmark with an implemented code which is not recommended
+* 🅱️ utton  "_GO(Bad)_" starts the benchmark with an implemented code which should produce an error
+* 🅱️ utton  "_GO(Good)_" starts the benchmark with an implemented code which should be fine to use
+
+
+The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folders "wiki_images" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
