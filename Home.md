@@ -25,7 +25,7 @@ function CodeWorks(code)
         //Using a global variable as string code
 	TypeYourCode("globalArray.push(0);");
 	
-	//Outputs:
+	//Outputs: 0
 	console.log(globalArray[0]);
 	
 }
@@ -52,7 +52,7 @@ CodeWorksNot();
 
 ```
 
-The function eval in function _**TypeYourCode**_ will interpret global varibles correctly, but will not if the variable is local like in _**CodeWorksNot**_. It seems that strings are not closures.
+The function _**eval**_ in function _**TypeYourCode**_ will interpret global variables correctly, but will not if the variable is local like in _**CodeWorksNot**_. It seems that strings are not [closures](https://github.com/Incrementis/Javascript-closures-fact-one-/wiki).
 
 The solution for this challenge should be avoiding strings as code and using functions if possible.
 
